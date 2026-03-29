@@ -1,0 +1,11 @@
+fastapi==0.104.1
+uvicorn==0.23.2
+yt-dlp
+librosa==0.10.1
+pydantic==2.5.2
+soundfile==0.12.1
+numpy==1.26.2
+openai-whisper
+demucs
+torchcodec
+aiofiles
